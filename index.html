@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priority To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Priority To-Do List</h1>
+
+    <div class="input-box">
+      <input type="text" id="task-input" placeholder="Enter a task">
+      <select id="priority-select">
+        <option value="High">Big Task</option>
+        <option value="Medium" selected>Medium Task</option>
+        <option value="Low">Small Task</option>
+      </select>
+      <button id="add-btn">Add</button>
+    </div>
+
+    <div class="sort-box">
+      <button id="sort-btn">Sort by Priority</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
